@@ -1,0 +1,10 @@
+{"level":"info","message":"Student registered","studentID":"6b1685c4f19730685d0199d1","timestamp":"2026-12-07T10:09:10.658Z"}
+{"email":"harshika@gmail.com","level":"info","message":"Student logged in","studentID":"6b1685c4f19730685d0199d1","timestamp":"2026-12-07T10:09:28.766Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T16:11:12.986Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T16:11:39.905Z"}
+{"level":"info","message":"Student added","studentID":"6b182c3c03039226d27074ea","timestamp":"2026-12-08T16:11:40.117Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T16:12:03.870Z"}
+{"level":"info","message":"Student added","studentID":"6b182c54168e047d73abfb18","timestamp":"2026-12-08T16:12:04.033Z"}
+{"level":"info","message":"Student added","studentID":"6b182c54168e047d73abfb19","timestamp":"2026-12-08T16:12:04.127Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-09T03:27:00.393Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-09T03:27:00.531Z"}
