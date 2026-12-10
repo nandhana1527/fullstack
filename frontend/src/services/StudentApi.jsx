@@ -1,5 +1,5 @@
 import axios from "axios";
-const API_URL = `${import.meta.env.VITR_API_URL}/api/students`;
+const API_URL = `${import.meta.env.VITE_API_URL}/api/students`;
 axios.defaults.withCredentials = true;
 
 
