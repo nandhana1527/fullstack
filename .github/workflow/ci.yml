@@ -61,8 +61,7 @@ jobs:
         with:
           node-version: 24
           cache: npm
-          cache-dependency-path: frontent/package-lock.json
-
+          
       - name: Install frontend packages
         run: npm ci
 
