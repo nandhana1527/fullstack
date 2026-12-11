@@ -1,56 +1,22 @@
-name: PulseWorks AI CI
+
+name: MERN Stack Internship CI
 
 on:
   push:
-     branches:
-         -main
+    branches:
+      - main
   pull_request:
-      branches:
-         -main
+    branches:
+      - main
+
 jobs:
-  #1.Frontend build
   frontend-build:
     name: Frontend Build
     runs-on: ubuntu-latest
+
     defaults:
       run:
         working-directory: frontend
-      steps:
-        - name: Get project code
-          uses: actions/checkout@v4
-
-      -name: Setup Node.js
-      uses: actions/setup-node@v4
-      with:
-         node-version: 26
-         cahce: npm
-         cache-depaartment: frontend/package-lock.json
-
-    -name: Install frontend packages
-    run: npm  ci
-    -name: Build fronetnd
-     run: npm run build
-     env:
-       VITE_API_URL: https://fullstack-1-juwl.onrender.com
-       VITE_SOCKET_URL: name: mern_stack_internship CI
-
-on:
-  push:
-    branches:
-      - main
-  pull_request:
-    branches:
-      - main
-
-jobs:
-  # 1. Frontend build
-  frontend-build:
-    name: Frontend Build
-    runs-on: ubuntu-latest
-
-    defaults:
-      run:
-        working-directory: frontent
 
     steps:
       - name: Get project code
@@ -59,9 +25,8 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 24
-          cache: npm
-          
+          node-version: 26
+
       - name: Install frontend packages
         run: npm ci
 
@@ -70,4 +35,3 @@ jobs:
         env:
           VITE_API_URL: https://fullstack-1-juwl.onrender.com
           VITE_SOCKET_URL: https://fullstack-1-juwl.onrender.com
-  
